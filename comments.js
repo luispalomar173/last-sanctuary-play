@@ -5,11 +5,11 @@
 	"use strict";
 
 	// From the form's "Get pre-filled link": .../forms/d/e/<form>/viewform?usp=pp_url&<field>=...
-	// While these are empty, Send opens the phone's share sheet instead.
-	const FORM = "";
-	const FIELD = "";
+	// If these are emptied, Send opens the phone's share sheet instead.
+	const FORM = "1FAIpQLSdLWrd4c5-j_l-Ez7M7go5xa0-AkBX54SeS2GndeuUQw_6fxg";
+	const FIELD = "entry.1516065602";
 	// scripts/build_web.sh fills this in.
-	const BUILD = "857d46e";
+	const BUILD = "c9af82e";
 
 	const COMMENTS = "last-sanctuary/comments";
 	const DRAFT = "last-sanctuary/comment-draft";
