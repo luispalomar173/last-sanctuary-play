@@ -9,7 +9,7 @@
 	const FORM = "1FAIpQLSdLWrd4c5-j_l-Ez7M7go5xa0-AkBX54SeS2GndeuUQw_6fxg";
 	const FIELD = "entry.1516065602";
 	// scripts/build_web.sh fills this in.
-	const BUILD = "1e176bd";
+	const BUILD = "8d1fc46";
 
 	const COMMENTS = "last-sanctuary/comments";
 	const DRAFT = "last-sanctuary/comment-draft";
